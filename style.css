@@ -1,0 +1,313 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #777ba9;
+    background-image:
+        radial-gradient(#4c497d 2px, transparent 3px),
+        radial-gradient(#999bc7 2px, transparent 3px);
+    background-size: 55px 55px, 75px 75px;
+    background-position: 0 0, 25px 30px;
+
+    font-family: Georgia, serif;
+    text-align: center;
+    color: white;
+}
+
+.birthday {
+    padding: 50px 15px;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 38px;
+    color: #ffe0ed;
+    text-shadow: 2px 3px #8e5784;
+}
+
+.subtitle {
+    margin: 12px 0 40px;
+}
+
+.cake {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.candles {
+    font-size: 35px;
+    letter-spacing: 12px;
+    margin-bottom: 15px;
+    animation: glow 2s infinite alternate;
+}
+
+.layer {
+    position: relative;
+    background: #fff6ed;
+    padding: 15px;
+    padding-top: 45px;
+    margin-bottom: -2px;
+    box-shadow: 0 5px 15px #39335b55;
+}
+
+.layer img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.layer1 {
+    width: 220px;
+}
+
+.layer1 img {
+    height: 260px;
+}
+
+.layer2 {
+    width: 310px;
+}
+
+.layer2 img {
+    height: 210px;
+}
+
+.layer3 {
+    width: 370px;
+}
+
+.layer3 img {
+    height: 260px;
+}
+
+.layer4 {
+    width: 440px;
+}
+
+.layer4 img {
+    height: 300px;
+}
+
+.lace {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 45px;
+    background: #f5a4ca;
+    z-index: 2;
+    border-bottom: 3px dashed #fff0f6;
+}
+
+h2 {
+    margin: 40px 0;
+    color: #ffe0ed;
+}
+
+@keyframes glow {
+    from {
+        opacity: 0.7;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 500px) {
+    .layer1 { width: 42%; }
+    .layer2 { width: 62%; }
+    .layer3 { width: 76%; }
+    .layer4 { width: 90%; }
+
+    .layer img {
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.birthday {
+    position: relative;
+    z-index: 1;
+}
+.layer {
+    animation: appear 1.2s ease both;
+}
+
+.layer2 {
+    animation-delay: 0.3s;
+}
+
+.layer3 {
+    animation-delay: 0.6s;
+}
+
+.layer4 {
+    animation-delay: 0.9s;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.layer {
+    position: relative;
+    background: #fff8f2;
+    padding: 15px;
+    padding-top: 45px;
+    margin-bottom: -2px;
+    border: 2px solid white;
+    box-shadow: 0 5px 15px #39335b55;
+}
+
+.layer img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Background */
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Birthday content */
+.birthday {
+    position: relative;
+    z-index: 1;
+    padding: 50px 15px;
+    overflow: hidden;
+    display: none;
+}
+
+/* Intro screen */
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    background: #777ba9;
+    color: white;
+}
+
+.intro h1 {
+    color: #ffe0ed;
+    font-size: 40px;
+}
+
+.intro button {
+    background: #f5a4ca;
+    color: white;
+    border: 2px solid white;
+    padding: 14px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Cake animation */
+.layer {
+    animation: appear 1.2s ease both;
+}
+
+.layer2 {
+    animation-delay: 0.3s;
+}
+
+.layer3 {
+    animation-delay: 0.6s;
+}
+
+.layer4 {
+    animation-delay: 0.9s;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    overflow: hidden;
+    background: #777ba9;
+}
+
+.intro-background {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: -1;
+}
+.candle {
+    cursor: pointer;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
